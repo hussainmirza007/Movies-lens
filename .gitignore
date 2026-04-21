@@ -1,0 +1,52 @@
+# Virtual Environment
+venv/
+env/
+.venv/
+.env/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Distribution / Packaging
+dist/
+build/
+*.egg-info/
+*.egg
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# Streamlit
+.streamlit/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Dataset Files (large)
+data/*.zip
+data/*.tar.gz
+
+# Model Artifacts (if saved)
+*.pkl
+*.joblib
+
+# Logs
+*.log
